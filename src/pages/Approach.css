@@ -1,0 +1,397 @@
+/* Page Hero Section */
+.page-hero {
+  position: relative;
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f4 100%);
+  padding: calc(var(--spacing-xl) + 80px) 0 var(--spacing-xl);
+  border-bottom: 1px solid #e5e7eb;
+  overflow: hidden;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+}
+
+.page-hero .hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.page-hero .hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.5) saturate(0.8);
+}
+
+.page-hero .hero-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(31, 42, 68, 0.7) 0%, rgba(31, 42, 68, 0.5) 100%);
+}
+
+.page-hero .container {
+  position: relative;
+  z-index: 10;
+}
+
+.hero-content {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.page-hero h1 {
+  font-size: 3rem;
+  font-weight: 300;
+  letter-spacing: -0.8px;
+  color: white;
+  line-height: 1.2;
+  text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.8);
+}
+}
+
+/* Approach Intro Section */
+.approach-intro-section {
+  padding: 5rem 0;
+  background: white;
+}
+
+.approach-lead {
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  font-weight: 400;
+  line-height: 1.7;
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+}
+
+.approach-statement {
+  font-size: 1.25rem;
+  color: #4a5568;
+  font-weight: 500;
+  line-height: 1.7;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  font-style: italic;
+}
+
+/* Decision Framework Section */
+.decision-framework {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f4 100%);
+}
+
+.decision-framework h2 {
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.framework-intro {
+  font-size: 1.2rem;
+  color: #4a5568;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  line-height: 1.7;
+}
+
+.framework-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  max-width: 1100px;
+  margin: 0 auto 3rem;
+}
+
+.framework-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  border-top: 4px solid var(--color-accent);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.framework-card:hover {
+  transform: translateY(-4px);
+}
+
+.framework-card h3 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.3px;
+}
+
+.framework-card p {
+  font-size: 1.1rem;
+  color: #4a5568;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.framework-conclusion {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 4px solid var(--color-accent);
+  font-size: 1.2rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* Underwriting Section */
+.underwriting-section {
+  padding: 5rem 0;
+  background: white;
+}
+
+.underwriting-section h2 {
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.underwriting-lead {
+  font-size: 1.4rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  line-height: 1.6;
+}
+
+.underwriting-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.underwriting-intro {
+  font-size: 1.15rem;
+  color: #4a5568;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.underwriting-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 3rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f4 100%);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border-left: 4px solid var(--color-accent);
+}
+
+.underwriting-list li {
+  padding: 1rem 0 1rem 2rem;
+  font-size: 1.1rem;
+  color: #4a5568;
+  line-height: 1.6;
+  position: relative;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.underwriting-list li:last-child {
+  border-bottom: none;
+}
+
+.underwriting-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.underwriting-emphasis {
+  font-size: 1.2rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  font-style: italic;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border-radius: 8px;
+  border-left: 4px solid var(--color-accent);
+}
+
+/* Discipline Section */
+.discipline-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f4 100%);
+}
+
+.discipline-section h2 {
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: 2.5rem;
+  letter-spacing: -0.5px;
+}
+
+.discipline-text {
+  font-size: 1.15rem;
+  color: #4a5568;
+  line-height: 1.8;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 1.5rem;
+}
+
+/* Role Section */
+.role-section {
+  padding: 5rem 0;
+  background: white;
+}
+
+.role-section h2 {
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.role-lead {
+  font-size: 1.3rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 3rem;
+  line-height: 1.7;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  max-width: 1100px;
+  margin: 0 auto 3rem;
+}
+
+.role-item {
+  padding: 2rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f4 100%);
+  border-radius: 8px;
+  border-left: 4px solid var(--color-accent);
+}
+
+.role-item h4 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  letter-spacing: -0.2px;
+}
+
+.role-item p {
+  font-size: 1.05rem;
+  color: #4a5568;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.role-conclusion {
+  font-size: 1.15rem;
+  color: #4a5568;
+  line-height: 1.8;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Responsibility Section */
+.responsibility-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+
+.responsibility-section h2 {
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: 2rem;
+  letter-spacing: -0.5px;
+}
+
+.responsibility-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.responsibility-statement {
+  font-size: 1.4rem;
+  color: var(--color-primary);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.responsibility-text {
+  font-size: 1.15rem;
+  color: #78350f;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .approach-intro-section,
+  .decision-framework,
+  .underwriting-section,
+  .discipline-section,
+  .role-section,
+  .responsibility-section {
+    padding: 3rem 0;
+  }
+  
+  .approach-lead {
+    font-size: 1.25rem;
+  }
+  
+  .framework-grid,
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .decision-framework h2,
+  .underwriting-section h2,
+  .discipline-section h2,
+  .role-section h2,
+  .responsibility-section h2 {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,360 @@
+/* Page Header Section */
+.page-header {
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f4 100%);
+  padding: calc(var(--spacing-xl) + 80px) 0 var(--spacing-lg);
+  border-bottom: 1px solid #e5e7eb;
+  margin-top: 0;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: -0.6px;
+  color: var(--color-primary);
+  text-align: center;
+}
+
+/* Content Section */
+.content-section {
+  padding: 5rem 0;
+  background: white;
+}
+
+.privacy-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.privacy-section {
+  margin-bottom: 3.5rem;
+  padding: 2.5rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f4 100%);
+  border-radius: 12px;
+  border-left: 4px solid var(--color-accent);
+  position: relative;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.privacy-section.highlight {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border-left-color: var(--color-accent);
+}
+
+.section-number {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  font-size: 3rem;
+  font-weight: 200;
+  color: rgba(199, 164, 108, 0.2);
+  line-height: 1;
+}
+
+.privacy-section h2 {
+  font-size: 1.75rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  color: var(--color-primary);
+  letter-spacing: -0.4px;
+  padding-right: 4rem;
+}
+
+.privacy-section p {
+  font-size: 1.05rem;
+  color: #6b7280;
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+
+.privacy-section p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-section.highlight p {
+  color: #78350f;
+}
+
+/* ICO Registration */
+.ico-registration {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 3px solid var(--color-accent);
+  margin-top: 1.5rem;
+}
+
+.ico-registration svg {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.ico-registration p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.ico-registration strong {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Data List */
+.data-list,
+.sharing-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0 0;
+}
+
+.data-list li,
+.sharing-list li {
+  padding: 0.75rem 0 0.75rem 2rem;
+  font-size: 1.05rem;
+  color: #6b7280;
+  line-height: 1.6;
+  position: relative;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.privacy-section.highlight .sharing-list li {
+  color: #78350f;
+}
+
+.data-list li:last-child,
+.sharing-list li:last-child {
+  border-bottom: none;
+}
+
+.data-list li::before,
+.sharing-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+/* Usage Grid */
+.usage-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.usage-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 6px;
+}
+
+.usage-icon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, var(--color-accent) 0%, #b8935f 100%);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: white;
+}
+
+.usage-item p {
+  margin: 0;
+  color: #6b7280;
+}
+
+/* Legal Basis Grid */
+.legal-basis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.basis-item {
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 3px solid var(--color-accent);
+}
+
+.basis-item h4 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  margin-bottom: 0.75rem;
+}
+
+.basis-item p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* No Sell Notice */
+.no-sell-notice {
+  margin-top: 2rem !important;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 3px solid var(--color-primary);
+  color: #78350f !important;
+  font-size: 1.1rem !important;
+}
+
+.no-sell-notice strong {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Retention Info */
+.retention-info {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 3px solid var(--color-accent);
+}
+
+.retention-info p {
+  margin: 0;
+  color: #6b7280;
+}
+
+/* Rights Grid */
+.rights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.right-item {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 3px solid var(--color-accent);
+  align-items: flex-start;
+}
+
+.right-icon {
+  color: var(--color-accent);
+  font-size: 1.5rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.right-content h4 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.right-content p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* Contact Section */
+.contact-section {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+
+.contact-box {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 3px solid var(--color-accent);
+}
+
+.contact-method {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-method strong {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.contact-method a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+  font-weight: 500;
+}
+
+.contact-method a:hover {
+  color: var(--color-primary);
+}
+
+/* Privacy Footer */
+.privacy-footer {
+  margin-top: 3rem;
+  padding: 2.5rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f4 100%);
+  border-radius: 12px;
+  border-left: 4px solid var(--color-primary);
+}
+
+.footer-note {
+  font-size: 1rem;
+  color: #6b7280;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.footer-note:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: 2rem;
+  }
+  
+  .content-section {
+    padding: 3rem 0;
+  }
+  
+  .privacy-section {
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .section-number {
+    font-size: 2rem;
+    top: 1.5rem;
+    right: 1.5rem;
+  }
+  
+  .privacy-section h2 {
+    font-size: 1.5rem;
+    padding-right: 3rem;
+  }
+  
+  .legal-basis-grid,
+  .rights-grid {
+    grid-template-columns: 1fr;
+  }
+}
